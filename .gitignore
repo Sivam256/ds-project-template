@@ -1,0 +1,11 @@
+# Data: keep client data out of git
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+# Secrets
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
